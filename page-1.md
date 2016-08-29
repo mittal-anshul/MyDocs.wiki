@@ -1,5 +1,6 @@
 `curl -v www.securitytube.net`    
 
+# input
 `root@kali:/home/amittal# nc www.securitytube.net 80`    
 `GET / HTTP/1.0`    
 `Host:www.securitytube.net`    
@@ -14,13 +15,13 @@
 `Server: Google Frontend`    
 `Content-Length: 31783`    
 
-
+# Input
 ` root@kali:/home/amittal# nc www.securitytube.net 80`    
 `GET / HTTP/1.1`    
 `Host: www.securitytube.net`    
 `connection:close`    
 
-### 
+# Output    
 `HTTP/1.1 200 OK`    
 `Content-Type: text/html; charset=utf-8`    
 `Cache-Control: no-cache`    
